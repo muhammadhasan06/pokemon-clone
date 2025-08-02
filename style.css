@@ -1,0 +1,935 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+
+.navbar {
+    width: 100%;
+    height: 64px;
+    border-bottom: solid 2px #dedede;
+    background-color: #f5f5f5;
+    position: absolute;
+    left: 0px;
+    top: 0px;
+    overflow-y: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    position: relative;
+}
+
+.nav-li {
+    list-style: none;
+    display: flex;
+    cursor: pointer;
+}
+
+.nav-li .logo {
+    height: 75px;
+    width: auto;
+    padding: 18px 11px 4px 11px;
+    background-color: #ffff;
+    color: #ffff;
+    box-shadow: 0px -2px 5px 4px rgba(18, 10, 10, 0.25);
+    -webkit-box-shadow: 0px -2px 5px 4px rgba(18, 10, 10, 0.25);
+    -moz-box-shadow: 0px -2px 5px 4px rgba(18, 10, 10, 0.25);
+}
+
+.nav-li .pokemoncenter {
+    padding: 20px 15px;
+    border-right: 5px solid rgba(177, 177, 177, 0.315);
+}
+
+.nav-li .corporate {
+    background-color: transparent;
+    padding: 22px 11px 0 11px;
+    border-right: 2px solid rgba(177, 177, 177, 0.315);
+}
+
+.nav-li .tcg {
+    padding: 18px 5px 8px 8px;
+}
+
+.nav-li .legend {
+    padding: 18px 5px 8px 3px;
+}
+
+.nav-li .legend img {
+    border-top: 2px solid rgba(177, 177, 177, 0.726);
+    border-left: 2px solid rgba(177, 177, 177, 0.788);
+}
+
+.nav-li .community {
+    padding: 18px 5px 8px 3px;
+}
+
+.nav-li .community img {
+    border-top: 2px solid rgba(177, 177, 177, 0.726);
+    border-left: 2px solid rgba(177, 177, 177, 0.788);
+}
+
+
+.nav-li .pokemoncenter img:hover,
+.corporate img:hover {
+    animation: pokemoncenter 0.1s linear;
+}
+
+@keyframes pokemoncenter {
+    from {
+        transform: translateY(8px)
+    }
+
+    to {
+        transform: translateY(0)
+    }
+}
+
+.nav-content-2 {
+    width: 100%;
+    height: 80px;
+    border-bottom: 2px solid rgba(218, 218, 218, 0.788);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+
+}
+
+
+.nav-li-2 {
+    overflow: visible;
+    position: relative;
+    top: 30px;
+    left: 0px;
+    width: 882px;
+    height: 88px;
+    display: flex;
+    list-style: none;
+    position: relative;
+    top: 0;
+}
+
+.nav-content-2 .nav-li-2 .li1 {
+    position: relative;
+    top: 6px;
+    left: 0px;
+    display: flex;
+    justify-content: center;
+    width: 125px;
+    height: 83px;
+    background-color: rgb(141, 141, 141);
+    border-bottom-left-radius: 5px;
+    z-index: 1;
+}
+
+.li1 i {
+
+    color: rgb(255, 255, 255);
+    position: absolute;
+    top: 25px;
+    font-size: 25px;
+    /* left: 15spx; */
+}
+
+.spanli1 {
+    font-size: 15px;
+    position: absolute;
+    top: 55px;
+    color: rgb(255, 255, 255);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.nav-content-2 .nav-li-2 .li2 {
+    position: relative;
+    top: 4.5px;
+    left: 0px;
+    width: 125px;
+    height: 85px;
+    display: flex;
+    justify-content: center;
+    border-bottom: 6px solid black;
+    border-bottom-color: rgb(255, 3, 3);
+    z-index: 1;
+}
+
+
+
+.li2 img {
+    width: 32px;
+    height: 32px;
+    position: absolute;
+    top: 18px;
+
+}
+
+.spanli2 {
+    font-size: 15px;
+    position: absolute;
+    top: 52px;
+    color: rgb(87, 87, 87);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.nav-content-2 .nav-li-2 .li3 {
+    width: 125px;
+    height: 85px;
+    display: flex;
+    justify-content: center;
+    border-bottom: 6px solid black;
+    border-bottom-color: rgba(255, 123, 0, 0.897);
+    position: relative;
+    top: 4.5px;
+    z-index: 1;
+}
+
+.li3 i {
+    color: rgb(100, 100, 100);
+    position: absolute;
+    top: 21px;
+    font-size: 28px;
+}
+
+.spanli3 {
+    font-size: 13px;
+    position: absolute;
+    top: 53px;
+    color: rgb(87, 87, 87);
+    font-family: Arial, Helvetica, sans-serif;
+    justify-content: center;
+}
+
+.spanli3 p {
+    font-size: 13px;
+    position: absolute;
+    top: 13px;
+    left: 30px;
+    color: rgb(87, 87, 87);
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+.nav-content-2 .nav-li-2 .li4 {
+    width: 125px;
+    height: 85px;
+    /* border: 2px solid black; */
+    display: flex;
+    justify-content: center;
+    border-bottom: 6px solid black;
+    border-bottom-color: rgb(216, 187, 24);
+    position: relative;
+    top: 4.5px;
+    z-index: 1;
+}
+
+.li4 i {
+    color: rgb(100, 100, 100);
+    position: absolute;
+    top: 21px;
+    font-size: 28px;
+}
+
+.spanli4 {
+    font-size: 15px;
+    position: absolute;
+    top: 52px;
+    color: rgb(99, 99, 99);
+    font-family: Arial, Helvetica, sans-serif;
+    justify-content: center;
+}
+
+.nav-content-2 .nav-li-2 .li5 {
+    width: 125px;
+    height: 85px;
+    /* border: 2px solid black; */
+    display: flex;
+    justify-content: center;
+    border-bottom: 6px solid black;
+    border-bottom-color: rgb(14, 204, 141);
+    position: relative;
+    top: 4.5px;
+    z-index: 1;
+}
+
+.li5 i {
+    color: rgb(100, 100, 100);
+    position: absolute;
+    top: 21px;
+    font-size: 28px;
+}
+
+.spanli5 {
+    font-size: 15px;
+    position: absolute;
+    top: 51px;
+    color: rgb(104, 104, 104);
+    font-family: Arial, Helvetica, sans-serif;
+    justify-content: center;
+}
+
+.nav-content-2 .nav-li-2 .li6 {
+    width: 125px;
+    height: 85px;
+    /* border: 2px solid black; */
+    display: flex;
+    justify-content: center;
+    border-bottom: 6px solid black;
+    border-bottom-color: rgb(0, 195, 255);
+    position: relative;
+    top: 4.5px;
+    z-index: 1;
+}
+
+.li6 i {
+    color: rgb(100, 100, 100);
+    position: absolute;
+    top: 22px;
+    font-size: 28px;
+}
+
+.spanli6 {
+    font-size: 13px;
+    position: absolute;
+    top: 52px;
+    color: rgb(105, 105, 105);
+    font-family: Arial, Helvetica, sans-serif;
+    justify-content: center;
+}
+
+.spanli6 p {
+    font-size: 13px;
+    position: absolute;
+    top: 14px;
+    left: 22px;
+    color: rgb(95, 95, 95);
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+.nav-content-2 .nav-li-2 .li7 {
+    width: 125px;
+    height: 85px;
+    /* border: 2px solid black; */
+    display: flex;
+    border-bottom-right-radius: 5px;
+    justify-content: center;
+    border-bottom: 6px solid black;
+    border-bottom-color: rgb(26, 85, 211);
+    position: relative;
+    top: 4.5px;
+    z-index: 1;
+}
+
+.li7 i {
+
+    color: rgb(100, 100, 100);
+    position: absolute;
+    top: 24px;
+    left: 70%px;
+    font-size: 28px;
+}
+
+.spanli7 {
+    font-size: 15px;
+    position: absolute;
+    top: 52px;
+    color: rgb(105, 105, 105);
+    font-family: Arial, Helvetica, sans-serif;
+    justify-content: center;
+}
+
+.nav-li-2 .li2:hover {
+    background-color: rgb(255, 3, 3);
+    color: white;
+}
+
+.nav-li-2 .li3:hover {
+    background-color: rgba(255, 123, 0, 0.897);
+    color: #ffffff;
+}
+
+.nav-li-2 .li4:hover {
+    background-color: rgb(216, 187, 24);
+    color: #ffffff;
+}
+
+.nav-li-2 .li5:hover {
+    background-color: rgb(14, 204, 141);
+    color: #ffffff;
+}
+
+.nav-li-2 .li6:hover {
+    background-color: rgb(0, 195, 255);
+    color: #ffffff;
+}
+
+.nav-li-2 .li7:hover {
+    background-color: rgb(26, 85, 211);
+    color: white;
+}
+
+.container-1 {
+    height: 1800px;
+    width: 100%;
+    background-image: url('body_bg.png');
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    top: 0px;
+}
+
+.nav-search {
+    height: 170px;
+    width: 60px;
+    position: absolute;
+    top: 170px;
+    left: 260px;
+    overflow: hidden;
+    position: fixed;
+    overflow: hidden;
+    border: 3px solid black;
+    border-top-right-radius: 15px;
+    border-bottom-right-radius: 15px;
+    border-left: none;
+    cursor: pointer;
+    z-index: 1;
+}
+
+
+
+.green {
+    height: 65%;
+    width: 60px;
+    background-color: green;
+    border-top-right-radius: 15px;
+
+}
+
+.green:hover {
+    background-color: darkgreen;
+}
+
+.img-login {
+    height: 50px;
+    width: 40px;
+    position: absolute;
+    top: 15px;
+    left: 10px;
+    background-image: url('profile-nav-signup.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+
+#loginp {
+    color: white;
+    font-size: 12px;
+    font-family: Arial, Helvetica, sans-serif;
+    position: absolute;
+    top: 60px;
+    left: 14px;
+}
+
+.search-icon {
+    height: 58px;
+    width: 60px;
+    color: rgb(255, 255, 255);
+    position: absolute;
+    left: 0px;
+    bottom: 0px;
+    font-size: 20px;
+    background-color: grey;
+}
+
+.icon {
+    color: white;
+    position: absolute;
+    top: 15px;
+    left: 15px;
+}
+
+.search-icon:hover {
+    background-color: rgb(39, 137, 228);
+}
+
+.container-son {
+    background-color: white;
+    background-image: url('container.png');
+    height: 200vh;
+    width: 70%;
+    position: absolute;
+    top: 0px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+
+}
+
+.container-content {
+    height: 900px;
+    width: 75%;
+    background-color: white;
+    position: absolute;
+    top: 0;
+    display: grid;
+    grid-template-columns: 610px auto;
+
+}
+
+#box1 {
+    height: 500px;
+    width: 573px;
+      position: relative;
+    top: 35px;
+    left: 20px;
+    border-radius: 5px;
+    overflow: hidden;
+
+}
+
+#img1 {
+    height: 322px;
+    width: 573px;
+    background-image: url('pokemon-tcg-pocket-169-en.png');
+    background-size:  cover;
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    border-radius: 5px;
+}
+
+
+
+#box1 #box1-son .p1 {
+    font-size: 22px;
+    color: white;
+    position: absolute;
+    bottom: 130px;
+    left: 40px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#box1 #box1-son .p2 {
+    font-size: 22px;
+    color: white;
+    position: absolute;
+    bottom: 105px;
+    left: 40px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#box1 #box1-son .p3 {
+    font-size: 16px;
+    color: rgba(255, 255, 255, 0.322);
+    position: absolute;
+    bottom: 57px;
+    left: 40px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#box1-son {
+    position: relative;
+    top: 322px;
+    height: 200px;
+    width: 573px;
+    background-color: rgba(3, 58, 207, 0.842);
+}
+
+#box2 {
+    height: 130px;
+    width: 240px;
+    position: relative;
+    top: 35px;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+#img2 {
+    background-image: url('scarlet-violet-34\ new.png');
+    height: 130px;
+    width: 170px;
+    background-size: contain;
+    background-repeat: no-repeat;
+    position: absolute;
+    top: 0px;
+    left: 0px;
+}
+
+#box2-son {
+    height: 130px;
+    width: 300px;
+    background-color: rgb(207, 171, 123);
+}
+
+#box2 #box2-son .p1-1 {
+    font-size: 19px;
+    color: rgb(255, 255, 255);
+    position: relative;
+    top: 18px;
+    left: 120px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#box2 #box2-son .p1-2 {
+    font-size: 19px;
+    color: rgb(255, 255, 255);
+    position: relative;
+    top: 18px;
+    left: 120px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#box2 #box2-son .p1-3 {
+    font-size: 19px;
+    color: rgb(255, 255, 255);
+    position: relative;
+    top: 19px;
+    left: 120px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#box2 #box2-son .p1-4 {
+    font-size: 20px;
+    color: rgb(255, 255, 255);
+    position: relative;
+    top: 18px;
+    left: 120px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#box3 {
+    height: 370px;
+    width: 240px;
+    position: absolute;
+    top: 180px;
+    left: 610px;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+#img3 {
+    height: 134px;
+    width: 240px;
+    background-image: url('sv10pt5-top-cards-169-en.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+
+#box3-son {
+    height: 450px;
+    width: 400px;
+    background-color: rgba(209, 17, 235, 0.534);
+    position: relative;
+    top: 0px;
+}
+
+#box3 #box3-son .p2-1 {
+    font-size: 20px;
+    color: rgb(255, 255, 255);
+    position: absolute;
+    top: 38px;
+    left: 14px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#box3 #box3-son .p2-2 {
+    font-size: 20px;
+    color: rgb(255, 255, 255);
+    position: absolute;
+    top: 62px;
+    left: 14px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#box3 #box3-son .p2-3 {
+    font-size: 20px;
+    color: rgb(255, 255, 255);
+    position: relative;
+    top: 86px;
+    left: 14px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#box3 #box3-son .p2-4 {
+    font-size: 20px;
+    color: rgb(255, 255, 255);
+    position: relative;
+    top: 85px;
+    left: 14px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#box3 #box3-son .p2-5 {
+    font-size: 20px;
+    color: rgb(255, 255, 255);
+    position: relative;
+    top: 84px;
+    left: 14px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#box4 {
+    height: 340px;
+    width: 270px;
+    position: relative;
+    top: 20px;
+    left: 20px;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+#img4 {
+    background-image: url('pokemon-go-169.png');
+    background-size: cover;
+    height: 160px;
+    width: 270px;
+}
+
+#box4-son {
+    height: 200px;
+    width: 270px;
+    background-color: rgb(252, 134, 189);
+}
+
+#box4 #box4-son .p4-1 {
+    font-size: 20px;
+    color: rgb(255, 255, 255);
+    position: relative;
+    top: 20px;
+    left: 14px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#box4 #box4-son .p4-2 {
+    font-size: 20px;
+    color: rgb(255, 255, 255);
+    position: relative;
+    top: 20px;
+    left: 14px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#box4 #box4-son .p4-3 {
+    font-size: 20px;
+    color: rgb(255, 255, 255);
+    position: relative;
+    top: 20px;
+    left: 14px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#box4 #box4-son .p4-4 {
+    font-size: 15px;
+    color: rgba(0, 0, 0, 0.541);
+    position: relative;
+    top: 30px;
+    left: 14px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#box4 #box4-son .p4-5 {
+    font-size: 15px;
+    color: rgba(0, 0, 0, 0.541);
+    position: relative;
+    top: 32px;
+    left: 14px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#box4 #box4-son .p4-6 {
+    font-size: 15px;
+    color: rgb(0, 0, 0, 0.541);
+    position: relative;
+    top: 33px;
+    left: 14px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#box5 {
+    height: 230px;
+    width: 240px;
+    position: relative;
+    top: 40px;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+#img5 {
+    height: 135px;
+    width: 240px;
+    background-image: url('pokemon-center-169.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+
+#box5-son {
+    height: 100px;
+    width: 240px;
+    background-color: rgba(10, 148, 202, 0.829);
+}
+
+#box5 #box5-son .p5-1 {
+    font-size: 19px;
+    color: rgba(255, 255, 255, 0.87);
+    position: relative;
+    top: 10px;
+    left: 14px;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+#box5 #box5-son .p5-2 {
+    font-size: 19px;
+    color: rgba(255, 255, 255, 0.87);
+    position: relative;
+    top: 10px;
+    left: 14px;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+#box5 #box5-son .p5-3 {
+    font-size: 19px;
+    color: rgba(255, 255, 255, 0.87);
+    position: relative;
+    top: 10px;
+    left: 14px;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+#box6 {
+    height: 320px;
+    width: 282px;
+    position: absolute;
+    top: 700px;
+    left: 725px;
+    border-radius: 5px;
+    overflow: hidden;
+    cursor: pointer;
+
+}
+
+#box1:hover {
+    animation: box6 0.2s linear;
+}
+
+@keyframes box6 {
+    from {
+        transform: translateY(7px);
+    }
+
+    to {
+        transform: translateY(0px);
+    }
+}
+
+#box2:hover {
+    animation: box6 0.2s linear;
+}
+
+@keyframes box6 {
+    from {
+        transform: translateY(7px);
+    }
+
+    to {
+        transform: translateY(0px);
+    }
+}
+
+#box3:hover {
+    animation: box6 0.2s linear;
+}
+
+@keyframes box6 {
+    from {
+        transform: translateY(7px);
+    }
+
+    to {
+        transform: translateY(0px);
+    }
+}
+
+#box4:hover {
+    animation: box6 0.2s linear;
+}
+
+@keyframes box6 {
+    from {
+        transform: translateY(7px);
+    }
+
+    to {
+        transform: translateY(0px);
+    }
+}
+
+#box5:hover {
+    animation: box6 0.2s linear;
+}
+
+@keyframes box6 {
+    from {
+        transform: translateY(7px);
+    }
+
+    to {
+        transform: translateY(0px);
+    }
+}
+
+#box6:hover {
+    animation: box6 0.2s linear;
+}
+
+@keyframes box6 {
+    from {
+        transform: translateY(7px);
+    }
+
+    to {
+        transform: translateY(0px);
+    }
+}
+
+#img6 {
+    height: 160px;
+    width: 310px;
+    background-image: url('wolfe-glick.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    position: relative;
+    left: -29px;
+}
+
+#box6-son {
+    height: 160px;
+    width: 282px;
+    background-color: rgba(0, 0, 0, 0.808);
+    position: relative;
+    top: 0;
+}
+
+#box6 #box6-son .p6-1 {
+    font-size: 19px;
+    color: rgba(255, 255, 255, 0.87);
+    position: relative;
+    top: 20px;
+    left: 14px;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+#carousel {
+    height: 400px;
+    width: 70%;
+    border: 2px solid black;
+    position: absolute;
+    top: 1300px;
+    left: 260px;
+}
